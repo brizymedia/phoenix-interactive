@@ -492,8 +492,8 @@ def build_notice():
   function esc(t){{return String(t==null?'':t).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c];}});}}
   fetch('https://raw.githubusercontent.com/{REPO}/photos/photos/notices.json?t='+Math.floor(Date.now()/120000),{{cache:'no-store'}}).then(function(r){{return r.ok?r.json():null;}}).then(function(j){{
     if(!j||!j.notices||!j.notices.length) return;
-    var st=[]; try{{st=JSON.parse(box.getAttribute('data-static')||'[]');}}catch(x){{}}
-    box.innerHTML=j.notices.concat(st).map(function(n,i){{return '<article class="nt in" id="n'+i+'"><time>'+esc(n.d)+'</time><h3>'+esc(n.t)+'</h3><p>'+esc(n.b||'')+'</p></article>';}}).join('');
+    // 서버(photos 가지)의 목록이 기준 — 관리자가 지운 공지가 다시 나오지 않게 페이지 기본 공지와 합치지 않는다
+    box.innerHTML=j.notices.map(function(n,i){{return '<article class="nt in" id="n'+i+'"><time>'+esc(n.d)+'</time><h3>'+esc(n.t)+'</h3><p>'+esc(n.b||'')+'</p></article>';}}).join('');
   }}).catch(function(){{}});
 }})();
 </script>'''
