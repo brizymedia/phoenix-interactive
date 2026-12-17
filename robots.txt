@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://brizymedia.github.io/phoenix-interactive/sitemap.xml

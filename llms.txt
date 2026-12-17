@@ -1,0 +1,18 @@
+# 피닉스인터랙티브 (PHOENIX INTERACTIVE)
+> 행사 음향 장비 렌탈 · 운영, 조명 · LED 영상 · 무대, 가수 · 공연팀 · 사회자 섭외를 맡는 회사. 슬로건 「Sounds good!」 — 작은 소리를 큰 울림으로.
+
+- 대표: 신연선 · 사업자등록번호 109-86-52395
+- 대표전화 02-555-1560 · pro@sound.kr
+- 본점: 경기도 성남시 분당구 판교역로10번길 6, B1 / 이천 사무소: 경기도 이천시 마장면 덕이로 17
+- 음향 장비: Shure BETA58, Shure KSM141, Shure ULXP4, Shure ULXD 4Q, Shure UR4D, Countryman B3, Midas M32R, Midas M32, ALLEN & HEATH Avantis, Powersoft M50Q, db Technologies ES802, HK AUDIO Polar 12, EAW SM109Z, Turbosound TXD-12M, HK AUDIO Contour Array
+- 조명 · 영상 · 무대: 무대 조명, LED 스크린 · 프로젝터 · 현장 중계, 트러스 · 단상 · 백월
+- 섭외: 삼순이(트로트 걸그룹), 아리현(팝페라 아티스트), 제니스(한국 대중 아카펠라의 정점), 김다솜(아나운서), 시아(SIA)(크로스오버 국악팀)
+- 주요 행사: 현대 BS&C 창립 10주년 기념식(2018. 11. 02, 플로팅 아일랜드 2F 컨벤션홀, 300명); 삼성전자 Galaxy Note10 Unpack (미국 동시 중계)(2019. 08. 08, 삼성전자 본사 7F 대강당, 300명); 여행 FESTA 2019(2019. 10. 18 ~ 20, 삼성동 코엑스 동문 앞 광장, 400명); 블랙핑크 제니 Press Interview(2018. 11. 12, 서울 청담동 플랫폼엘, 50명); 탤런트 송지효님 팬 싸인회(2019. 03. 10, 스타필드 고양, 200명); 문재인 대통령 취임 2년, 출입기자와의 만남(2019. 10. 25, 청와대 녹지원, 360명)
+
+## 페이지
+- [회사 소개](https://brizymedia.github.io/phoenix-interactive/about.html)
+- [음향 장비](https://brizymedia.github.io/phoenix-interactive/equipment.html)
+- [조명 · 영상 · 무대](https://brizymedia.github.io/phoenix-interactive/stage.html)
+- [행사 갤러리](https://brizymedia.github.io/phoenix-interactive/gallery.html)
+- [섭외](https://brizymedia.github.io/phoenix-interactive/casting.html)
+- [견적 문의](https://brizymedia.github.io/phoenix-interactive/contact.html)
